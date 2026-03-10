@@ -48,6 +48,7 @@ h2 {
 
 .column-narrow {
     width: 30%; 
+    
     float: left; 
     padding-right: 3%; 
     min-height: 175px;
@@ -100,9 +101,10 @@ i {
 }
 
 img.profile-image {
-    /*width: 300px; */
+    width: 250px; */
     height: 300px;
     border-radius: 50%;
+    padding: 10px 10px 10px 10px;
     /*float: left;
     margin-right: 30px;*/
 }
